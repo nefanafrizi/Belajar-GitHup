@@ -1,0 +1,21 @@
+header {
+padding: 30px;
+background-color: #ffffff;
+text-align: center;
+color: rgb(0, 0, 0);
+}
+nav {
+background-color: #eaeaea;
+padding: 5px;
+}
+nav li {display: inline;
+list-style-type: none;
+margin-right: 20px; }
+.konten1 {
+text-align: center;
+float: left;
+width: 50%;
+height: 450px;
+padding: 0;
+background-color: rgb(208, 245, 252);
+}
